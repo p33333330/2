@@ -1,0 +1,7 @@
+{
+  "name": "GestureFlow AI",
+  "description": "A futuristic gesture-controlled interface using MediaPipe for hand tracking and Gemini for content analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
